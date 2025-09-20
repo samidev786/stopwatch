@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+   <div class="center">
+   <h1 class="text-center text-white">Speed</h1>
+    <input type="number" id="speedInput" value="1000" placeholder="Enter speed in Milliseconds">
+    <h1 class="text-center text-white">StopWatch</h1>
+
+    <div class="centered-box bg-white" id="timer">
+    <span id="hours">00:</span>
+    <span id="minutes">00:</span>
+    <span id="seconds">00</span>
+    <span id="am/pm"></span>
+ </div>
+ <div class="btnDiv">
+    <button type="button" id="startBtn" class="btn btn-primary fs-4 px-3">Start</button>
+    <button type="button" id="stopBtn" class="btn btn-danger fs-4 px-3">Stop</button>
+    <button type="button" id="resetBtn" class="btn btn-warning text-white fs-4 px-3">reset</button>    
+ </div>
+</div>
+     
+<script src="./app.js"></script>    
+</body>
+</html>
